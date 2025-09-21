@@ -230,9 +230,6 @@ else:
     plt.title(f"Classe prevista: 🐱 Gato ({1 - prediction[0][0]:.2f})")
 
 plt.show()
-
-
-**Resultado:**
 ```
 ## 🖼️ Exemplos de Predição
 
